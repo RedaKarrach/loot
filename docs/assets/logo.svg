@@ -1,26 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="loot logo: a stealer's sack with a stolen key sticking out">
-  <defs>
-    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3" result="b"/>
-      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-  <rect width="256" height="256" rx="56" fill="#0b0b0d"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="loot logo: a thief's sack overflowing with a key, a browser cookie and a card, stamped with an F grade">
+<defs>
+<radialGradient id="bg" cx="50%" cy="40%" r="75%"><stop offset="0" stop-color="#2c0d1c"/><stop offset="1" stop-color="#0a0408"/></radialGradient>
+<filter id="glow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="haze" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="24"/></filter>
+<clipPath id="tile"><rect x="6" y="6" width="500" height="500" rx="112"/></clipPath>
+<linearGradient id="sack" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6a670"/><stop offset="1" stop-color="#7d5430"/></linearGradient><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6f95"/><stop offset="1" stop-color="#a8234d"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset="1" stop-color="#d99a1e"/></linearGradient>
+</defs>
+<rect x="6" y="6" width="500" height="500" rx="112" fill="url(#bg)" stroke="#45162c" stroke-width="2"/>
+<g clip-path="url(#tile)">
 
-  <!-- the sack -->
-  <path d="M78 122 C58 146 56 184 74 206 C92 228 164 228 182 206 C200 184 198 146 178 122 Z" fill="#1a1013" stroke="#ff4d6d" stroke-width="8" stroke-linejoin="round" filter="url(#glow)"/>
-  <!-- gathered neck -->
-  <path d="M100 122 C96 108 104 98 116 94 H140 C152 98 160 108 156 122" fill="#1a1013" stroke="#ff4d6d" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
-  <!-- tie -->
-  <path d="M94 123 H162" stroke="#ff4d6d" stroke-width="8" stroke-linecap="round"/>
+<ellipse cx="256" cy="330" rx="170" ry="120" fill="#ff4d7a" opacity=".14" filter="url(#haze)"/>
+<!-- loot spilling out of the mouth -->
+<g transform="rotate(-24 208 132)">
+  <rect x="150" y="96" width="128" height="80" rx="12" fill="url(#card)"/>
+  <rect x="150" y="114" width="128" height="16" fill="#1b0a14" opacity=".7"/>
+  <rect x="166" y="144" width="30" height="20" rx="4" fill="#ffd166"/>
+</g>
+<g transform="rotate(32 330 120)">
+  <circle cx="318" cy="120" r="22" fill="none" stroke="url(#gold)" stroke-width="12"/>
+  <path d="M340,120 H402 M384,120 V138 M368,120 V134" stroke="url(#gold)" stroke-width="12" stroke-linecap="round"/>
+</g>
+<circle cx="292" cy="178" r="40" fill="#c98a4b"/>
+<circle cx="292" cy="178" r="40" fill="none" stroke="#8a5a2a" stroke-width="4"/>
+<g fill="#4a2a12"><circle cx="278" cy="164" r="7"/><circle cx="304" cy="168" r="6"/><circle cx="290" cy="192" r="7"/><circle cx="312" cy="194" r="5"/></g>
+<!-- the sack -->
+<path d="M186,204 C176,176 208,170 256,170 C304,170 336,176 326,204 C320,222 300,230 256,230 C212,230 192,222 186,204 Z" fill="#6e4a2a"/>
+<path d="M206,232 C146,258 96,336 116,404 C132,456 192,468 256,468 C320,468 380,456 396,404 C416,336 366,258 306,232 Z" fill="url(#sack)"/>
+<path d="M150,300 C138,340 140,390 168,430" fill="none" stroke="#f3d2a6" stroke-width="12" stroke-linecap="round" opacity=".3"/>
+<path d="M204,226 C232,240 280,240 308,226" fill="none" stroke="#ff4d7a" stroke-width="14" stroke-linecap="round"/>
+<path d="M300,232 C320,250 330,270 322,290" fill="none" stroke="#ff4d7a" stroke-width="9" stroke-linecap="round"/>
+<!-- the grade stamp -->
+<g transform="rotate(-12 262 360)" filter="url(#soft)">
+  <circle cx="262" cy="360" r="56" fill="none" stroke="#ff4d7a" stroke-width="9"/>
+  <path d="M244,330 H284 M244,330 V392 M244,360 H276" fill="none" stroke="#ff4d7a" stroke-width="14" stroke-linecap="round"/>
+</g>
 
-  <!-- the key, half out of the bag -->
-  <g stroke="#ff4d6d" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
-    <circle cx="170" cy="52" r="17" fill="#0b0b0d" stroke-width="8"/>
-    <path d="M158 64 L122 100" stroke-width="10" fill="none"/>
-    <path d="M136 86 L146 96 M128 94 L136 102" stroke-width="8" fill="none"/>
-  </g>
-
-  <!-- a token peeking out too -->
-  <path d="M104 100 L84 86 L96 74 L116 88" fill="#1a1013" stroke="#ff4d6d" stroke-width="6" stroke-linejoin="round"/>
+</g>
 </svg>
